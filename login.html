@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — S UP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body font-sans antialiased">
+
+  <header class="site-header">
+    <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 min-h-20 sm:min-h-24 py-3 flex items-center justify-between gap-6">
+      <a href="index.html" class="brand shrink-0" aria-label="S UP home">
+        <span class="brand-tile">S</span>
+        <span class="brand-word">UP</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+      <nav class="flex items-center gap-6 text-sm font-medium text-black">
+        <a href="index.html" class="nav-link text-black">Invest</a>
+        <a href="portfolio.html" class="nav-link text-black">Portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center px-4 py-12">
+    <section class="auth-card w-full max-w-md p-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-indigo-600 mb-2">S UP Demo Account</p>
+      <h1 class="text-2xl font-extrabold text-slate-900">Welcome back</h1>
+      <p class="text-sm text-slate-500 mt-1 mb-6">Sign in to continue building your startup portfolio.</p>
+
+      <form id="login-form" novalidate class="space-y-4">
+        <div class="field">
+          <label for="name">Full name</label>
+          <div class="input-wrap">
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required />
+          </div>
+          <p class="error-text" id="name-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <div class="input-wrap">
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+          </div>
+          <p class="error-text" id="email-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input id="password" class="password-input" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required />
+            <button class="toggle" type="button" id="toggle-password" aria-label="Show password" aria-pressed="false" title="Show password">
+              <svg id="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <svg id="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                <path d="M10.6 6.1A10.6 10.6 0 0 1 12 6c6.4 0 10 6 10 6a17 17 0 0 1-3.2 3.7"></path>
+                <path d="M6.6 6.6A17 17 0 0 0 2 12s3.6 6 10 6a10.6 10.6 0 0 0 4.4-.9"></path>
+                <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path>
+                <line x1="3" y1="3" x2="21" y2="21"></line>
+              </svg>
+            </button>
+          </div>
+          <p class="error-text" id="password-error" role="alert"></p>
+        </div>
+
+        <button class="button full" type="submit">Continue (Demo Account)</button>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+      </form>
+
+      <p class="text-xs text-slate-500 text-center mt-5">
+        Demo only — no real account is created and no data leaves your browser.
+      </p>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="header.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
